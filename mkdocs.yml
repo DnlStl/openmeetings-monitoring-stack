@@ -28,8 +28,8 @@ plugins:
 
 nav:
   - Home: index.md
-  - Core Services:
+  - Infrastructure Setup:
+    - Docker Compose Core: docker-compose.md
     - Apache OpenMeetings: openmeetings.md
-  - Monitoring:
-    - Uptime Kuma Setup: uptime-kuma.md
-    - Telegram Alerting: telegram-bot.md
+  - Monitoring & Security:
+    - Network Security (Watch Your LAN): watch-your-lan.md

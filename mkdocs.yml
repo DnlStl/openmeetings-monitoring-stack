@@ -1,0 +1,35 @@
+site_name: OpenMeetings Monitoring Stack
+site_url: https://github.com/DnlStl/openmeetings-monitoring-stack
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Core Services:
+    - Apache OpenMeetings: openmeetings.md
+  - Monitoring:
+    - Uptime Kuma Setup: uptime-kuma.md
+    - Telegram Alerting: telegram-bot.md

@@ -33,3 +33,4 @@ nav:
     - Apache OpenMeetings: openmeetings.md
   - Monitoring & Security:
     - Network Security (Watch Your LAN): watch-your-lan.md
+    - Metrics Dashboard (Grafana): grafana.md
